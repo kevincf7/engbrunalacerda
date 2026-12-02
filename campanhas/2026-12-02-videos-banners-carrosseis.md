@@ -1,7 +1,8 @@
 # 2026-12-02 — Vídeos, Banners e Carrosséis (PENDENTE)
 
-**Status:** não subida — assinatura OneClick Ads cancelada (plano "Fase de Testes", venceu em 30/11/2026).
-Todas as chamadas retornam `SUBSCRIPTION_NOT_ACTIVE`.
+**Status:** não subida. O plano "Fase de Testes" da OneClick venceu em 30/11/2026. Em 01/12 às 21h20
+a conta caiu no plano gratuito, que só faz leitura: criar campanha e subir vídeo retornam
+`FREE_PLAN_FEATURE_LOCKED`. É preciso o plano Starter (ou reativar o plano anterior).
 
 - **Conta:** act_367662610821507
 - **Criativos:** https://drive.google.com/drive/u/0/folders/1GIbudvpNIEUiUgm5K890vn4zBCTHIGF5
@@ -55,3 +56,17 @@ Somente os arquivos de `BANNERS/STORIES`. Posicionamentos: **somente** `instagra
 Posicionamentos: os da referência; se ela usa os 4 do Instagram, recolocar os que a ferramenta remover.
 
 **Total previsto:** R$ 850/dia.
+
+## Referências escolhidas (todas ABO, objetivo Vendas, Instagram nos 4 posicionamentos)
+
+| Formato | Campanha de referência | Conjunto de referência |
+|---|---|---|
+| Vídeo | [REGRA] [LP] [ABO] [COMPRA] [FRIO] [2026_11_DDA] [1-5-1] - VIDEOS E | [AUTO IG] [A+] Aberto - VID_278 (120253435215270163) |
+| Imagem | [LP] [ABO] [COMPRA] [FRIO] [2026_11_DDA] [1-5-X] - ESTATICOS LPs V2-V6 | [AUTO IG] [A+] Aberto - P3G V6 mercado (120253359202310163) |
+| Carrossel | [LP] [ABO] [COMPRA] [FRIO] [2026_11_DDA] [1-5-1] - CARROSSEL | [AUTO IG] [A+] Aberto - CARR_69 (120253308251010163) |
+
+Textos da referência (página 286603588447424, botão SAIBA MAIS, título "Ingressos Limitados"):
+- Vídeo: link `https://evento.engbrunalacerda.com.br/especialista-regularizacao/`, texto sem data.
+- Imagem: link `.../especialista-regularizacao-v6-mercado`, texto diz **"no dia 21/11"** (data antiga).
+- Carrossel: link `.../especialista-regularizacao/`, texto diz **"no dia 21/11"** (data antiga).
+- UTMs (todas): `utm_source=facebookads&utm_campaign={{campaign.name}}|{{campaign.id}}&utm_medium=cpc_{{adset.name}}|{{adset.id}}&utm_content={{ad.name}}|{{ad.id}}`
