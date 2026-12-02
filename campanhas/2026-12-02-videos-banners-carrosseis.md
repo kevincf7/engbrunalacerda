@@ -10,7 +10,19 @@ a conta caiu no plano gratuito, que só faz leitura: criar campanha e subir víd
 - **Início:** 02/12 às 00:01 (fuso da conta)
 - **Status ao criar:** tudo ATIVO
 - **Referência:** um conjunto da conta que tenha anúncio do mesmo formato (vídeo / imagem / carrossel)
-- **Textos, link, CTA e UTMs:** copiar da referência
+- **Textos, link, CTA e UTMs:** copiar da referência, exceto o texto principal, que é o abaixo em
+  **todas** as 3 campanhas (sem a data "21/11" que estava nos anúncios de imagem e carrossel)
+
+```
+🚨 INGRESSOS LIBERADOS 🚨
+
+Engenheiro ou arquiteto: eu vou te mostrar ao vivo como atuar com regularização de imóveis do diagnóstico ao primeiro cliente, passando por Prefeitura, Cartório e Receita Federal.
+
+Tudo em um sábado, do zero.
+Ingresso por apenas R$27.
+
+Clique em SAIBA MAIS.
+```
 
 ## Campanha 1 — Vídeos (1-x-x, ABO, R$ 50/dia por conjunto = R$ 200/dia)
 
