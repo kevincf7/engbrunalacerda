@@ -29,3 +29,10 @@ Copy herdada dos vídeos já ativos no conjunto (`PASS_26_12_VID_01`–`05`):
 
 - Os posicionamentos do conjunto não foram alterados, a pedido do usuário.
 - A versão Stories de cada imagem será trocada manualmente no Gerenciador de Anúncios.
+
+## Resultado
+
+- 19/19 anúncios criados, nenhuma falha (ad IDs `120253698118440163` … `120253698164230163`).
+- Os posicionamentos do conjunto continuam com os 5 do Instagram, sem alteração.
+- A OneClick marcou as imagens como de feed: compatíveis com Feed/Perfil e incompatíveis com
+  Reels/Stories até a versão vertical ser colocada à mão.
