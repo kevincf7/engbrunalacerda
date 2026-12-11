@@ -44,6 +44,38 @@ Faturamento final − investimento total = R$ 65.307,46.
 - Criativos: VID_255 (R$ 5.589, 30 ingressos, 6 DDA), VID_268 (R$ 2.674, 17, 4), RMKT_07 (R$ 1.798, 12, 4).
 - Gastaram sem ingresso na Hubla: IMG_05, VID_79_E, VID_262, VID_260, CARR_65, RMKT_01.
 
+## Entrada de criativos novos × CPA (Meta)
+
+Fonte: gasto e compras diárias do gerenciador (Stract, aba "Stract Kevin"; conferido ao vivo na Meta
+pela OneClick, ex.: VIDEOS D = R$ 4.117,32 e 28 compras nas duas fontes), sem a campanha [LP] [ISCA].
+Ingressos reais pela Hubla (utm_content), incluindo as 7 vendas com UTM quebrada.
+
+| Período | Invest./dia | Ingressos/dia | CPA real | CPA gerenciador | CPA base × novos (mesmos dias) | % vendas de criativos novos |
+|---|---|---|---|---|---|---|
+| 08–16/11 (só base) | R$ 517 | 1,7 | R$ 310,12 | R$ 332,27 | R$ 281 × – | 0% |
+| 17–22/11 (lotes 1 e 2) | R$ 1.498 | 6,7 | R$ 224,75 | R$ 242,96 | R$ 279 × R$ 178 | 42% |
+| 23/11–01/12 (lote 3) | R$ 1.708 | 7,6 | R$ 226,12 | R$ 226,11 | R$ 255 × R$ 231 | 62% |
+| 02–04/12 (lote 4) | R$ 1.643 | 8,3 | R$ 197,20 | R$ 133,24 | – × R$ 197 | 100% |
+| Total | R$ 1.257 | 5,5 | R$ 229,37 | R$ 217,61 | R$ 288 × R$ 216 | 58% |
+
+| Lote | Entrada | Criativos | Invest. | Ingressos | CPA | DDA | Conv. | ROAS (DDA R$ 1.697) |
+|---|---|---|---|---|---|---|---|---|
+| Base (IMG, CARR_64–68, VID_236–264) | 08–13/11 | 31 | R$ 16.690 | 58 | R$ 288 | 8 | 13,8% | 0,97 |
+| Lote 1 (VID_263/265/266, CARR_69) | 15–17/11 | 4 | R$ 2.164 | 9 | R$ 240 | 1 | 11,1% | 0,98 |
+| Lote 2 vídeos D (VID_268–273) | 18/11 | 6 | R$ 5.820 | 30 | R$ 194 | 6 | 20,0% | 1,97 |
+| Lote 2 estáticos LPs V2–V6 | 18/11 | 30 | R$ 1.491 | 3 | R$ 497 | 1 | 33,3% | 1,22 |
+| Lote 3 vídeos E (VID_274–278) | 23/11 | 5 | R$ 2.115 | 12 | R$ 176 | 1 | 8,3% | 1,04 |
+| Lote 3 remarketing (RMKT_01–07) | 24/11 | 7 | R$ 2.800 | 15 | R$ 187 | 5 | 33,3% | 3,27 |
+| Lote 4 (variações, CARR novos, VID_279–297) | 02–03/12 | 61 | R$ 2.867 | 11 | R$ 261 | 3 | 27,3% | 1,96 |
+| Novos (lotes 1 a 4) | | 113 | R$ 17.256 | 80 | R$ 216 | 17 | 21,2% | 1,87 |
+
+Leitura: a verba triplicou depois dos lotes e o CPA caiu 27% (R$ 310 → R$ 225). Nos mesmos dias, os criativos
+novos venderam mais barato que a base (17–22/11: R$ 178 × R$ 279), e os compradores deles converteram mais no
+DDA (21,2% × 13,8%). Na reta final, parte da melhora também vem da proximidade do evento.
+Limites: o gasto por anúncio não tem data, então em campanhas com criativos de lotes diferentes o gasto diário
+foi dividido pela participação de cada anúncio no gasto total; 10 vendas sem criativo identificável ficam fora
+da tabela por lote.
+
 ## Aprendizados
 
 - Escalar VID_255, VID_268 e RMKT_07; o remarketing quente teve ROAS 3,5.
