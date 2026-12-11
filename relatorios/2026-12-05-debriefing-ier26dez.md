@@ -69,6 +69,23 @@ Ingressos reais pela Hubla (utm_content), incluindo as 7 vendas com UTM quebrada
 | Lote 4 (variações, CARR novos, VID_279–297) | 02–03/12 | 61 | R$ 2.867 | 11 | R$ 261 | 3 | 27,3% | 1,96 |
 | Novos (lotes 1 a 4) | | 113 | R$ 17.256 | 80 | R$ 216 | 17 | 21,2% | 1,87 |
 
+CPA pelo gerenciador (investimento ÷ compras do pixel), para comparar com a Hubla:
+
+| Lote | Compras pixel | CPA gerenciador | CPA Hubla |
+|---|---|---|---|
+| Base | 62 | R$ 269 | R$ 288 |
+| Lote 1 | 9 | R$ 240 | R$ 240 |
+| Lote 2 vídeos D | 35 | R$ 166 | R$ 194 |
+| Lote 2 estáticos | 4 | R$ 373 | R$ 497 |
+| Lote 3 vídeos E | 9 | R$ 235 | R$ 176 |
+| Lote 3 remarketing | 25 | R$ 112 | R$ 187 |
+| Lote 4 | 16 | R$ 179 | R$ 261 |
+| Novos (lotes 1 a 4) | 98 | R$ 176 | R$ 216 |
+
+Pelo gerenciador, novos × base fica R$ 176 × R$ 269 (−35%, contra −25% pela Hubla). Nos mesmos dias:
+17–22/11 R$ 279 × R$ 190; 23/11–01/12 R$ 266 × R$ 206. A maior diferença entre as fontes está no remarketing e nas
+variações do lote 4, em que o pixel conta mais compras que a UTM (provavelmente por visualização sem clique).
+
 Leitura: a verba triplicou depois dos lotes e o CPA caiu 27% (R$ 310 → R$ 225). Nos mesmos dias, os criativos
 novos venderam mais barato que a base (17–22/11: R$ 178 × R$ 279), e os compradores deles converteram mais no
 DDA (21,2% × 13,8%). Na reta final, parte da melhora também vem da proximidade do evento.
