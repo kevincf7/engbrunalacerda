@@ -21,5 +21,5 @@
 ## Decisões
 
 - 4 posicionamentos, como nos estáticos do DDA de novembro. A OneClick removeu Reels e Stories na criação; foram recolocados com `updateAdSet`.
-- B01 cita "segunda, 4 de janeiro": perde o sentido depois de 04/01, pausar nessa data.
+- B01 cita "segunda, 4 de janeiro". Decidido em 28/12: deixar rodando, sem pausa programada para essa data.
 - Sem data de término: pausar antes do curso (16/01).
